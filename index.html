@@ -166,7 +166,7 @@
           <div class="card__row">
             <dt>Subway</dt>
             <dd>[2·4·5호선] 동대문역사문화공원역 <span class="nowrap">1번 출구</span><br>
-              <span class="dim">1번 출구 → 장충단로변 서쪽 보행로 → DDP 북단 우회 → 동쪽 오르막길 슬로프 → A2 게이트 (티켓부스)</span></dd>
+              <span class="dim">지상 동선: 1번 출구 → 장충단로변 서쪽 보행로 → DDP 북단 우회 → 동쪽 오르막길 슬로프 → A2 게이트 (티켓부스)<br>지하 동선: 어울림광장(B2) → A1 게이트 → 지하 직진 → A2 게이트 (오후 8시 이후 봉쇄)</span></dd>
           </div>
           <div class="card__row">
             <dt>Parking</dt>
@@ -184,21 +184,19 @@
         </div>
       </div>
 
-      <!-- A2 gate · ticket booth site map -->
+      <!-- A2 gate · ticket booth site map — 지상 동선 + 지하 동선(A1) -->
       <figure class="sitemap" id="sitemap">
         <img src="assets/ddp_ticket_booth_map.png" width="1080" height="1350"
-             alt="아트홀 1관 찾아오는 길 안내 지도 — 동대문역사문화공원역 1번 출구에서 장충단로변 서쪽 보행로로 DDP 북단을 돌아 동쪽 보행로를 내려간 뒤, 한양도성 남단에서 U턴해 디자인장터 옆 오르막길 슬로프(경사로)를 올라 A2 게이트 티켓부스로 이어지는 도보 동선, 아트홀 1관 정문은 우회"
+             alt="아트홀 1관 찾아오는 길 안내 지도 — 지상 동선(민트 실선 · 상시 이용): 동대문역사문화공원역 1번 출구에서 장충단로변 서쪽 보행로로 DDP 북단을 돌아 동쪽 보행로를 내려간 뒤, 한양도성 남단에서 U턴해 디자인장터 옆 오르막길 슬로프(경사로)를 올라 A2 게이트 티켓부스로 이어지는 도보 동선. 지하 동선(주황 점선 · 오후 8시 이후 봉쇄): 어울림광장(B2)에서 A1 게이트로 들어가 지하 내부를 직진해 A2 게이트 티켓부스로 이어지는 동선. 서울라이트 행사로 지하 동선(A1 게이트)은 오후 8시(20:00) 이후 봉쇄."
              loading="lazy" decoding="async">
       </figure>
 
-      <figure class="slope-photo">
-        <img src="assets/ddp_slope_guide.jpg" width="594" height="422"
-             alt="현장 사진 — 왼쪽 곡면 벽에 디자인장터(Design Market) 표기가 있고, 그 옆 오르막길 슬로프(경사로)를 따라 올라가면 깃발과 조명이 켜진 DDP 아트홀 1관이 보입니다"
-             loading="lazy" decoding="async">
-        <figcaption><strong>디자인장터</strong> 옆 <strong>오르막길 슬로프(경사로)</strong> · 현장 사진</figcaption>
-      </figure>
+      <!-- ① 지상 동선 (상시 이용) -->
+      <div class="route-block route-block--ground">
+        <h3 class="route-block__title">지상 동선 <span>상시 이용 · 약 640m / 도보 10~11분</span></h3>
+        <p class="route-block__desc">어느 시간대든 이용할 수 있는 바깥 보행로 동선입니다. 슬로프(경사로)를 이용하며 엘리베이터는 없습니다.</p>
 
-      <ol class="walk-steps" aria-label="A2 게이트 티켓부스 도보 안내">
+        <ol class="walk-steps" aria-label="지상 동선 — A2 게이트 티켓부스 도보 안내">
         <li class="walk-steps__item">
           <em>1</em>
           <div>
@@ -216,8 +214,8 @@
         <li class="walk-steps__item">
           <em>3</em>
           <div>
-            <strong>아트홀 1관 정문은 지나치지 말고 계속 직진</strong>
-            <span>어울림광장 쪽 정문(A1)으로 들어가지 말고, 보행로를 따라 올라갑니다.</span>
+            <strong>서쪽 보행로를 따라 계속 북쪽으로</strong>
+            <span>지상 동선은 어울림광장 쪽 A1 게이트로 들어가지 않고, 바깥 보행로를 따라 DDP 북단까지 올라갑니다.</span>
           </div>
         </li>
         <li class="walk-steps__item">
@@ -241,14 +239,64 @@
             <span>계단이 아닌 경사로(슬로프)입니다. 디자인장터 옆 오르막길 슬로프를 약 100m 올라가면 북쪽 A2 게이트와 티켓부스가 나옵니다.</span>
           </div>
         </li>
-      </ol>
+        </ol>
+
+        <figure class="slope-photo">
+          <img src="assets/ddp_slope_guide.jpg" width="594" height="422"
+               alt="현장 사진 — 왼쪽 곡면 벽에 디자인장터(Design Market) 표기가 있고, 그 옆 오르막길 슬로프(경사로)를 따라 올라가면 깃발과 조명이 켜진 DDP 아트홀 1관이 보입니다"
+               loading="lazy" decoding="async">
+          <figcaption><strong>디자인장터</strong> 옆 <strong>오르막길 슬로프(경사로)</strong> · 현장 사진</figcaption>
+        </figure>
+      </div>
+
+      <!-- ② 지하 동선 (A1 게이트 · 오후 8시 이후 봉쇄) -->
+      <div class="route-block route-block--underground">
+        <h3 class="route-block__title">지하 동선 <span>A1 게이트 · 오후 8시 이후 봉쇄</span></h3>
+        <p class="route-block__desc">어울림광장(B2)에서 A1 게이트로 들어가 지하 내부를 곧장 걸어 A2 게이트로 이어지는 동선입니다.</p>
+
+        <ol class="walk-steps walk-steps--underground" aria-label="지하 동선 — A2 게이트 티켓부스 안내">
+          <li class="walk-steps__item">
+            <em>1</em>
+            <div>
+              <strong>어울림광장 (B2)</strong>
+              <span>동대문역사문화공원역 1번 출구와 바로 이어지는 지하 2층 광장입니다.</span>
+            </div>
+          </li>
+          <li class="walk-steps__item">
+            <em>2</em>
+            <div>
+              <strong>A1 게이트로 들어가기</strong>
+              <span>어울림광장(B2)에서 아트홀 1관 쪽 A1 게이트(아트홀 1관 정문)로 들어갑니다.</span>
+            </div>
+          </li>
+          <li class="walk-steps__item">
+            <em>3</em>
+            <div>
+              <strong>지하 내부를 따라 북쪽으로 직진</strong>
+              <span>아트홀 1관 지하 내부를 따라 북쪽 A2 게이트 방향으로 곧장 걸어갑니다.</span>
+            </div>
+          </li>
+          <li class="walk-steps__item walk-steps__item--goal">
+            <em>4</em>
+            <div>
+              <strong>A2 게이트 · 티켓부스</strong>
+              <span>지하 내부 끝, A2 게이트의 티켓부스에서 초대권 티켓을 확인합니다.</span>
+            </div>
+          </li>
+        </ol>
+
+        <div class="walk-alert" role="note">
+          <p class="walk-alert__title">⚠ 오후 8시(20:00) 이후에는 서울라이트 행사로 지하 동선이 봉쇄됩니다.</p>
+          <p class="walk-alert__body">오후 8시 이후 도착 시 반드시 <strong>지상 동선</strong>을 이용해 주세요.</p>
+        </div>
+      </div>
 
       <div class="walk-note">
-        <p class="walk-note__title">약 640m · 도보 약 10~11분 · 슬로프(경사로) 이용 · 엘리베이터 없음</p>
+        <p class="walk-note__title">지상 동선 약 640m · 도보 약 10~11분 · 슬로프(경사로) 이용 · 엘리베이터 없음</p>
         <p class="walk-note__body">
-          아트홀 1관 정문(어울림광장 쪽)은 우회합니다. DDP 북단(북문)에서 티켓부스로 바로 들어갈 수 없어,
-          동쪽 보행로로 내려갔다가 한양도성 남단에서 되돌아 나온 뒤 <strong>디자인장터 옆 오르막길 슬로프(경사로)</strong>를
-          올라가야 합니다. 슬로프 위 북쪽 <strong>A2 게이트</strong>의 <strong>티켓부스</strong>에서 확인합니다.
+          <strong>지상 동선</strong>은 DDP 북단(북문)에서 티켓부스로 바로 들어갈 수 없어, 동쪽 보행로로 내려갔다가 한양도성 남단에서 되돌아 나온 뒤
+          <strong>디자인장터 옆 오르막길 슬로프(경사로)</strong>를 올라가야 합니다. 슬로프 위 북쪽 <strong>A2 게이트</strong>의 <strong>티켓부스</strong>에서 확인합니다.
+          <strong>지하 동선</strong>(어울림광장(B2) → A1 게이트 → A2 게이트)은 서울라이트 행사로 <strong>오후 8시(20:00) 이후 봉쇄</strong>됩니다.
         </p>
       </div>
     </section>
