@@ -1,6 +1,6 @@
-# 2026 BILLBOARD KOREA NIGHT : COUNTDOWN — 일반인 초대
+# 2026 BILLBOARD KOREA NIGHT : COUNTDOWN — 초대권 티켓 등록
 
-《2026 BILLBOARD KOREA NIGHT : COUNTDOWN》 **일반인 초대 등록 페이지**입니다.
+《2026 BILLBOARD KOREA NIGHT : COUNTDOWN》 **초대권 티켓 등록 페이지**입니다.
 빌드 도구 없이 정적 파일만으로 동작하고, GitHub Pages에 그대로 올리면 됩니다.
 
 - 행사: **2026 BILLBOARD KOREA NIGHT : COUNTDOWN**
@@ -37,7 +37,7 @@ cd work/countdown_guest_invite/web
 python3 -m http.server 8000      # → http://localhost:8000
 ```
 
-`?rsvp=1`로 열면 등록 시트가 바로 뜹니다(카톡 안내용 딥링크).
+`?rsvp=1`로 열면 등록 시트가 바로 뜹니다(카톡 안내용 딥링크). 이미 나간 링크 호환을 위해 주소 파라미터 이름 `rsvp`는 그대로 둡니다(화면에는 표시되지 않음).
 
 ## 설정 (`config.js`)
 

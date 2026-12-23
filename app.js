@@ -1,5 +1,5 @@
 /* =============================================================
-   2026 BILLBOARD KOREA NIGHT : COUNTDOWN — 일반인 초대
+   2026 BILLBOARD KOREA NIGHT : COUNTDOWN — 초대권 티켓 등록
    Vanilla JS, no dependencies. All settings live in config.js.
    ============================================================= */
 (function () {
@@ -92,7 +92,7 @@
     }, 2600);
   })();
 
-  /* ── 3. RSVP sheet ────────────────────────────────────────── */
+  /* ── 3. Registration sheet ────────────────────────────────────────── */
   var modal = $('rsvpModal');
   if (!modal) {
     if (isClosedNow()) applyClosedUI(); else startCountdown();
@@ -274,17 +274,17 @@
   function setLoading(on) {
     submitBtn.disabled = on;
     submitBtn.classList.toggle('is-loading', on);
-    submitBtn.querySelector('.btn-submit__label').textContent = on ? '보내는 중…' : '초대 등록하기';
+    submitBtn.querySelector('.btn-submit__label').textContent = on ? '보내는 중…' : '초대권 티켓 등록하기';
   }
 
   /**
-   * Send one RSVP to the configured endpoint.
+   * Send one registration to the configured endpoint.
    * Resolves with the endpoint's response (or {} for no-cors), rejects with an Error
    * carrying .code ("ENDPOINT_NOT_CONFIGURED" | "TIMEOUT" | "HTTP_4xx" | "NETWORK").
    */
   function submitRsvp(payload) {
     if (!FORM_ENDPOINT) {
-      var cfgErr = new Error('RSVP endpoint is not configured');
+      var cfgErr = new Error('registration endpoint is not configured');
       cfgErr.code = 'ENDPOINT_NOT_CONFIGURED';
       return Promise.reject(cfgErr);
     }
@@ -352,7 +352,7 @@
     var mark = modal.querySelector('#rsvpViewDone .done__mark');
     if (mark) mark.innerHTML = MARK_CHECK;
 
-    doneTitle.textContent = '초대 등록이 완료되었습니다';
+    doneTitle.textContent = '초대권 티켓 등록이 완료되었습니다';
     doneDesc.textContent = note || '2026년의 마지막 밤, DDP에서 뵙겠습니다.';
 
     viewForm.hidden = true;
