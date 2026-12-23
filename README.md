@@ -21,9 +21,11 @@
 | `assets/poster.jpg` | 최종 2차 라인업 공식 포스터 (983×1323) |
 | `assets/timetable.jpg` | 최종 타임테이블 (1080×1350) |
 | `assets/og.jpg` | 카톡·문자 링크 미리보기 카드 1200×630 |
+| `assets/ddp_ticket_booth_map.png` | A2 게이트·티켓부스 찾아오는 길 사이트맵 1080×1350 (동대문역사문화공원역 1번 출구 → 장충단로 서쪽 보행로 → A2 게이트, 정문 우회) |
 | `assets/favicon.png` | 파비콘 64×64 |
 | `robots.txt`, `.nojekyll` | 검색엔진 수집 차단 + GitHub Pages 정적 서빙 |
 | `tools/build_assets.py` | 포스터·타임테이블·OG·파비콘 다시 만들기 (Pillow) |
+| `tools/make_sitemap.py` | A2 게이트·티켓부스 사이트맵(`assets/ddp_ticket_booth_map.png`) 그리기 (Pillow, OSM 지오메트리) |
 | `tools/verify.py` | 정적 검사: 경로·중복 id·JS 문법·필수 문구·금지 문구·폼 필드 |
 | `tools/shoot.py` | 실제 브라우저로 390/360/1280px 렌더 + 등록 시트·마감 상태 스크린샷 (`tools/shots/`) |
 | `tools/test_submit.py` | 로컬 스텁 서버로 등록 성공·미설정·마감·검증·중복·실패 경로 테스트 |
