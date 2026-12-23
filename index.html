@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>2026 BILLBOARD KOREA NIGHT : COUNTDOWN — 일반인 초대</title>
+<meta name="description" content="2026 BILLBOARD KOREA NIGHT : COUNTDOWN · 2026. 12. 31 (THU) 19:00 — 2027. 01. 01 03:00 · DDP 아트홀 1관. 일반인 초대 등록 페이지.">
+<meta name="theme-color" content="#05060a">
+<meta name="robots" content="noindex, nofollow">
+<meta name="format-detection" content="telephone=no">
+
+<!-- Link preview (KakaoTalk · iMessage · X). og:image must be an ABSOLUTE URL.
+     Target: https://bbk-events.github.io/bbk-2026countdown-guest/
+     If the repo name changes, update the two image URLs below. See README.md -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="2026 BILLBOARD KOREA NIGHT : COUNTDOWN — 일반인 초대">
+<meta property="og:description" content="2026. 12. 31 (THU) 19:00 — 2027. 01. 01 03:00 · DDP 아트홀 1관 · 일반인 초대 등록">
+<meta property="og:image" content="https://bbk-events.github.io/bbk-2026countdown-guest/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="2026 BILLBOARD KOREA NIGHT : COUNTDOWN — 일반인 초대">
+<meta name="twitter:description" content="2026. 12. 31 (THU) 19:00 — 2027. 01. 01 03:00 · DDP 아트홀 1관 · 일반인 초대 등록">
+<meta name="twitter:image" content="https://bbk-events.github.io/bbk-2026countdown-guest/assets/og.jpg">
+
+<link rel="icon" type="image/png" href="assets/favicon.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Noto+Sans+KR:wght@300;400;500&family=Noto+Serif+KR:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<noscript><style>.reveal{opacity:1!important;transform:none!important}.rsvp-bar{position:static}</style></noscript>
+</head>
+<body>
+<div class="app" id="app">
+
+  <main>
+    <!-- ══ HERO ══ -->
+    <section class="hero">
+      <p class="hero__kicker">2026 BILLBOARD KOREA <span>×</span> SEOULCon</p>
+      <p class="hero__kicker hero__kicker--sub">New Year's Eve Countdown</p>
+
+      <figure class="hero__poster">
+        <img src="assets/poster.jpg" width="983" height="1323"
+             alt="2026 BILLBOARD KOREA NIGHT : COUNTDOWN 공식 포스터 — CHANNEL TRES, I-DLE SOYEON, N.FLYING, QWER, RAIDEN, COOGIE, ROYAL 44, THE JAYNE, MOON SUJIN, EVAN PAK, CLASSY"
+             fetchpriority="high" decoding="async">
+      </figure>
+
+      <div class="hero__meta">
+        <p class="hero__date">
+          <span>2026. 12. 31 <em>(THU)</em> 19:00</span>
+          <span class="hero__to"><span class="hero__dash">—</span> 2027. 01. 01 03:00</span>
+        </p>
+        <p class="hero__venue">
+          <strong>DDP 아트홀 1관</strong>
+          <span>동대문디자인플라자 · DDP ART HALL 1 · 서울</span>
+        </p>
+        <p class="hero__tags">
+          <span class="tag tag--mint">일반인 초대</span>
+          <span class="tag tag--gold">만 19세 이상 입장 가능</span>
+        </p>
+        <p class="hero__age">NO MINORS ALLOWED · 19+ · 신분증 지참</p>
+      </div>
+
+      <!-- RSVP deadline countdown -->
+      <div class="deadline" id="deadlineBox">
+        <p class="deadline__label">Registration closes in</p>
+        <p class="deadline__date">마감: 2026년 12월 31일(목) 오후 1시</p>
+        <div class="countdown" id="countdown" aria-label="초대 등록 마감까지 남은 시간">
+          <div class="countdown__grid" id="countdownGrid">
+            <div class="countdown__cell"><b id="cdDays">--</b><em>DAYS</em></div>
+            <div class="countdown__cell"><b id="cdHours">--</b><em>HRS</em></div>
+            <div class="countdown__cell"><b id="cdMins">--</b><em>MIN</em></div>
+            <div class="countdown__cell"><b id="cdSecs">--</b><em>SEC</em></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- closed notice (shown automatically once the deadline has passed) -->
+    <div class="closed-notice" id="closedNotice" role="status" hidden>
+      <p class="closed-notice__title">접수가 마감되었습니다</p>
+      <p class="closed-notice__body">일반인 초대 등록이 마감되었습니다.<br>마감: 2026년 12월 31일(목) 오후 1시</p>
+    </div>
+
+    <!-- ══ INVITATION ══ -->
+    <section class="section invite reveal" id="invitation">
+      <p class="eyebrow">Invitation</p>
+      <h1 class="invite__en">The last night,<br>together.</h1>
+
+      <p class="invite__lead">
+        2026년의 마지막 밤,<br>
+        여러분을 초대합니다.
+      </p>
+      <p class="invite__ko">
+        2026년 12월 31일 저녁부터 2027년 1월 1일 새벽까지, DDP 아트홀 1관에서
+        《2026 BILLBOARD KOREA NIGHT : COUNTDOWN》이 열립니다.
+        한 해의 마지막 순간을 함께 나눌 일반인 초대 등록 페이지입니다.
+      </p>
+      <p class="invite__en-body">
+        From the last night of 2026 into the first hours of 2027, join BILLBOARD KOREA and
+        SEOULCon at DDP Art Hall 1, Seoul, as we count down to a new year.
+      </p>
+      <p class="invite__sign">BILLBOARD KOREA <span>×</span> SEOULCon</p>
+    </section>
+
+    <!-- ══ LINEUP ══ -->
+    <section class="section lineup-sec reveal" id="lineup">
+      <header class="section__head">
+        <p class="eyebrow">Lineup</p>
+        <h2 class="section__title">출연 아티스트</h2>
+      </header>
+
+      <ul class="lineup">
+        <li><span class="lineup__idx">01</span><span class="lineup__name">CHANNEL TRES</span></li>
+        <li><span class="lineup__idx">02</span><span class="lineup__name">I-DLE SOYEON</span></li>
+        <li><span class="lineup__idx">03</span><span class="lineup__name">N.FLYING</span></li>
+        <li><span class="lineup__idx">04</span><span class="lineup__name">QWER</span></li>
+        <li><span class="lineup__idx">05</span><span class="lineup__name">RAIDEN</span></li>
+        <li><span class="lineup__idx">06</span><span class="lineup__name">COOGIE</span></li>
+        <li><span class="lineup__idx">07</span><span class="lineup__name">ROYAL 44</span></li>
+        <li><span class="lineup__idx">08</span><span class="lineup__name">THE JAYNE</span></li>
+        <li><span class="lineup__idx">09</span><span class="lineup__name">MOON SUJIN</span></li>
+        <li><span class="lineup__idx">10</span><span class="lineup__name">EVAN PAK</span></li>
+        <li><span class="lineup__idx">11</span><span class="lineup__name">CLASSY</span></li>
+      </ul>
+
+      <figure class="timetable">
+        <img src="assets/timetable.jpg" width="1080" height="1350"
+             alt="2026 BILLBOARD KOREA NIGHT : COUNTDOWN 타임테이블 — 2026. 12. 31 THU, DDP ART HALL 1"
+             loading="lazy" decoding="async">
+      </figure>
+
+      <p class="note">출연진 및 프로그램은 주최 측 사정에 따라 변경될 수 있습니다.</p>
+    </section>
+
+    <!-- ══ SHOW INFO ══ -->
+    <section class="section info-sec reveal" id="info">
+      <header class="section__head">
+        <p class="eyebrow">Show Info</p>
+        <h2 class="section__title">공연 안내</h2>
+      </header>
+
+      <div class="card">
+        <dl class="card__list">
+          <div class="card__row">
+            <dt>Date</dt>
+            <dd>2026. 12. 31 (목) 19:00 — 2027. 01. 01 (금) 03:00</dd>
+          </div>
+          <div class="card__row">
+            <dt>Venue</dt>
+            <dd>DDP 아트홀 1관</dd>
+          </div>
+          <div class="card__row">
+            <dt>Admission</dt>
+            <dd>
+              <strong>일반인 초대</strong><br>
+              <span class="dim">등록 후 현장에서 등록하신 성함, 생년월일, 휴대폰 번호 뒤 4자리로 확인합니다.</span>
+              <span class="age-badge">만 19세 이상 입장 가능 · 신분증 지참</span>
+            </dd>
+          </div>
+          <div class="card__row">
+            <dt>RSVP</dt>
+            <dd>
+              이름 · 생년월일 · 휴대폰 번호 뒤 4자리만 입력하면 끝<br>
+              <span class="dim">등록 마감: 2026년 12월 31일(목) 오후 1시</span>
+            </dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ══ VENUE ══ -->
+    <section class="section venue-sec reveal" id="venue">
+      <header class="section__head">
+        <p class="eyebrow">Venue &amp; Directions</p>
+        <h2 class="section__title">오시는 길</h2>
+      </header>
+
+      <div class="card">
+        <p class="venue__name">DDP 아트홀 1관</p>
+        <p class="venue__sub">동대문디자인플라자 · Dongdaemun Design Plaza</p>
+
+        <dl class="card__list">
+          <div class="card__row">
+            <dt>Address</dt>
+            <dd>서울특별시 중구 을지로 281 (동대문디자인플라자)</dd>
+          </div>
+          <div class="card__row">
+            <dt>Subway</dt>
+            <dd>[2·4·5호선] 동대문역사문화공원역 <span class="nowrap">1번·2번 출구</span></dd>
+          </div>
+          <div class="card__row">
+            <dt>Parking</dt>
+            <dd>행사 당일 DDP 내 주차장 <strong>만차</strong> 예상<br><span class="dim">대중교통 또는 택시(북문 하차) 이용 권장 · 자차 이용 시 인근 외부 주차장 별도 주차</span></dd>
+          </div>
+        </dl>
+
+        <div class="venue__actions">
+          <a class="btn-map btn-map--kakao"
+             href="https://map.kakao.com/link/search/%EB%8F%99%EB%8C%80%EB%AC%B8%EB%94%94%EC%9E%90%EC%9D%B8%ED%94%8C%EB%9D%BC%EC%9E%90"
+             target="_blank" rel="noopener noreferrer">카카오맵</a>
+          <a class="btn-map btn-map--naver"
+             href="https://map.naver.com/p/search/%EB%8F%99%EB%8C%80%EB%AC%B8%EB%94%94%EC%9E%90%EC%9D%B8%ED%94%8C%EB%9D%BC%EC%9E%90"
+             target="_blank" rel="noopener noreferrer">네이버지도</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ NOTES + FOOTER ══ -->
+    <section class="section notes reveal">
+      <p class="notes__line">이 페이지는 2026 BILLBOARD KOREA NIGHT : COUNTDOWN 일반인 초대 등록 페이지입니다.</p>
+      <p class="notes__line">만 19세 이상 입장 가능 · 현장 입장 시 신분증을 지참해 주세요.</p>
+      <p class="notes__line">현장에서 등록하신 성함과 휴대폰 번호 뒤 4자리로 확인합니다.</p>
+    </section>
+
+    <footer class="footer">
+      <p class="footer__brand">BILLBOARD KOREA <span>×</span> SEOULCon</p>
+      <p class="footer__copy">© 2026 BILLBOARD KOREA INC.</p>
+    </footer>
+  </main>
+
+  <!-- ══ STICKY RSVP BAR ══ -->
+  <div class="rsvp-bar" id="rsvpBar">
+    <div class="rsvp-bar__inner">
+      <p class="rsvp-bar__note" id="rsvpBarNote">마감: 2026년 12월 31일(목) 오후 1시</p>
+      <button type="button" class="btn-rsvp" id="rsvpOpen" aria-haspopup="dialog" aria-controls="rsvpModal">
+        <span id="rsvpOpenLabel">일반인 초대 등록</span><em>RSVP</em>
+      </button>
+    </div>
+  </div>
+
+  <!-- ══ RSVP SHEET ══ -->
+  <div class="rsvp" id="rsvpModal" role="dialog" aria-modal="true" aria-labelledby="rsvpTitle" aria-hidden="true" data-open="false">
+    <div class="rsvp__backdrop" data-close></div>
+
+    <div class="rsvp__sheet" role="document">
+      <div class="rsvp__handle" aria-hidden="true"></div>
+
+      <!-- form view -->
+      <div class="rsvp__view" id="rsvpViewForm">
+        <p class="rsvp__eyebrow">Guest Invitation</p>
+        <h2 class="rsvp__title" id="rsvpTitle">일반인 초대 등록</h2>
+        <p class="rsvp__desc">2026 BILLBOARD KOREA NIGHT : COUNTDOWN<br>2026. 12. 31 (목) 19:00 · DDP 아트홀 1관</p>
+        <p class="rsvp__deadline"><strong>마감: 2026년 12월 31일(목) 오후 1시</strong></p>
+
+        <form id="rsvpForm" novalidate autocomplete="on">
+          <div class="field" data-field="name">
+            <label for="guestName">이름<span class="req" aria-hidden="true">*</span></label>
+            <input id="guestName" name="name" type="text" inputmode="text" maxlength="30"
+                   placeholder="예) 홍길동" autocomplete="name" required>
+            <p class="field__err">이름을 입력해 주세요.</p>
+          </div>
+
+          <div class="field" data-field="birth">
+            <label for="birth">생년월일<span class="req" aria-hidden="true">*</span></label>
+            <input id="birth" name="birth" type="text" inputmode="numeric" maxlength="10"
+                   placeholder="19950504" autocomplete="bday" required>
+            <p class="field__hint">8자리로 입력 (예: 19950504) · 신분증 확인용</p>
+            <p class="field__err">생년월일 8자리(YYYYMMDD)를 정확히 입력해 주세요.</p>
+          </div>
+
+          <div class="field" data-field="phone4">
+            <label for="phone4">휴대폰 번호 뒤 4자리<span class="req" aria-hidden="true">*</span></label>
+            <input id="phone4" name="phone4" type="text" inputmode="numeric" maxlength="4"
+                   placeholder="0000" pattern="[0-9]{4}" autocomplete="off" required>
+            <p class="field__hint">현장 확인용 · 숫자 4자리</p>
+            <p class="field__err">숫자 4자리를 입력해 주세요.</p>
+          </div>
+
+          <div class="field field--check" data-field="consent">
+            <label class="check" for="consent">
+              <input id="consent" name="consent" type="checkbox" value="true" required>
+              <span class="check__box" aria-hidden="true"></span>
+              <span class="check__text">[필수] 개인정보 수집·이용에 동의합니다<span class="req" aria-hidden="true">*</span></span>
+            </label>
+            <details class="check__detail">
+              <summary>내용 보기</summary>
+              <p>수집 항목: 이름, 생년월일, 휴대폰 번호 뒤 4자리<br>이용 목적: 일반인 초대 등록 확인 및 현장 본인 확인·입장 관리<br>보유 기간: 행사 종료 후 지체 없이 파기</p>
+            </details>
+            <p class="field__err">개인정보 수집·이용에 동의해 주세요.</p>
+          </div>
+
+          <p class="rsvp__age">만 19세 이상 입장 가능 (신분증 지참)</p>
+
+          <!-- spam trap (hidden from people, visible to bots) -->
+          <div class="hp" aria-hidden="true">
+            <label for="companyUrl">Website</label>
+            <input id="companyUrl" name="company_url" type="text" tabindex="-1" autocomplete="off">
+          </div>
+
+          <p class="rsvp__notice" id="rsvpNotice" role="alert" hidden></p>
+
+          <button type="submit" class="btn-submit" id="rsvpSubmit">
+            <span class="btn-submit__label">초대 등록하기</span>
+            <span class="btn-submit__spinner" aria-hidden="true"></span>
+          </button>
+
+          <p class="rsvp__privacy">입력하신 정보는 일반인 초대 등록 확인과 현장 본인 확인 목적으로만 사용되며,<br>행사 종료 후 지체 없이 파기됩니다.</p>
+        </form>
+      </div>
+
+      <!-- success view -->
+      <div class="rsvp__view rsvp__view--done" id="rsvpViewDone" hidden>
+        <div class="done__mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5 9.5 18 20 6.5"/></svg>
+        </div>
+        <h2 class="rsvp__title" id="rsvpDoneTitle">초대 등록이 완료되었습니다</h2>
+        <p class="rsvp__desc" id="rsvpDoneDesc">2026년의 마지막 밤, DDP에서 뵙겠습니다.</p>
+
+        <dl class="summary" id="rsvpSummary"></dl>
+
+        <p class="rsvp__privacy">현장 입장 시 신분증을 지참해 주세요.</p>
+        <button type="button" class="btn-submit btn-submit--ghost" data-close>확인</button>
+      </div>
+
+      <!-- closed view -->
+      <div class="rsvp__view rsvp__view--done" id="rsvpViewClosed" hidden>
+        <div class="done__mark done__mark--warn" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.5v7"/><circle cx="12" cy="17" r="0.9" fill="currentColor" stroke="none"/></svg>
+        </div>
+        <h2 class="rsvp__title">접수가 마감되었습니다</h2>
+        <p class="rsvp__desc">일반인 초대 등록이 마감되었습니다.<br>마감: 2026년 12월 31일(목) 오후 1시</p>
+        <button type="button" class="btn-submit btn-submit--ghost" data-close>확인</button>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
