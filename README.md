@@ -14,7 +14,7 @@
 
 | 파일 | 설명 |
 | --- | --- |
-| `index.html` | 페이지 본문 (히어로·초대 글·라인업·타임테이블·공연 안내·오시는 길·푸터·등록 시트) |
+| `index.html` | 페이지 본문 (히어로·타임테이블·공연 안내·오시는 길·푸터·등록 시트) |
 | `styles.css` | 다크 네온 테마, 모바일 우선(360~480px), 데스크톱은 480px 컬럼 중앙 정렬 |
 | `app.js` | 마감 카운트다운, 마감 시 폼 닫힘, 스크롤 리빌, 등록 시트 열기/닫기, 3항목 검증, `submitRsvp()` 전송 |
 | `config.js` | **설정 파일** — `eventStart`, `deadline`, `endpoint`, `formMode` |
@@ -22,7 +22,7 @@
 | `assets/timetable.jpg` | 최종 타임테이블 (1080×1350) |
 | `assets/og.jpg` | 카톡·문자 링크 미리보기 카드 1200×630 |
 | `assets/ddp_ticket_booth_map.png` | A2 게이트·티켓부스 찾아오는 길 사이트맵 1080×1350 — 두 동선을 한 장에: **지상 동선**(민트 실선 · 상시 이용: 동대문역사문화공원역 1번 출구 → 서쪽 보행로 → DDP 북단 우회 → 동쪽 보행로 → 한양도성 남단 U턴 → 디자인장터 옆 오르막길 슬로프 → A2 게이트, 약 640m · 도보 약 10~11분) + **지하 동선**(주황 점선: 어울림광장(B2) → A1 게이트 → 지하 내부 직진 → A2 게이트 · 서울라이트 행사로 오후 8시(20:00) 이후 봉쇄) |
-| `assets/ddp_slope_guide.jpg` | 현장 참고 사진 — 디자인장터 옆 오르막길 슬로프(경사로) (594×422, Teo 제공 2026-12-23) |
+| `assets/ddp_slope_guide.jpg` | 현장 참고 사진 — 디자인장터 옆 오르막길 슬로프(경사로) (594×225 와이드 배너, 2026-12-23 편집: 전경 포스터 거치대 제거·세로 크롭) |
 | `assets/favicon.png` | 파비콘 64×64 |
 | `robots.txt`, `.nojekyll` | 검색엔진 수집 차단 + GitHub Pages 정적 서빙 |
 | `tools/build_assets.py` | 포스터·타임테이블·OG·파비콘 다시 만들기 (Pillow) |
@@ -89,7 +89,7 @@ tools/deploy_pages_existing.sh bbk-events/bbk-2026countdown-guest
 
 ## 문구·디자인 바꾸기
 
-- 행사 정보, 초대 문구, 라인업, 공연 안내, 오시는 길: `index.html`
+- 행사 정보, 타임테이블, 공연 안내, 오시는 길: `index.html`
 - 색·간격·타이포: `styles.css` 상단 `:root` 변수 (`--mint`, `--bg`, `--shell` …)
 - 포스터·타임테이블 교체: `../source/poster_full.jpg`, `../source/timetable.jpg`를 바꾼 뒤
   ```bash
