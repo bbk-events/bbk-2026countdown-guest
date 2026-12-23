@@ -319,6 +319,27 @@ main { display: block; padding-bottom: 8px; }
   height: auto;
 }
 
+.slope-photo {
+  margin: 14px 0 0;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  overflow: hidden;
+  background: #070a0f;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.42);
+}
+.slope-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.slope-photo figcaption {
+  padding: 12px 16px 14px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--ink-dim);
+}
+.slope-photo figcaption strong { color: var(--mint-soft); font-weight: 600; }
+
 .walk-steps {
   margin: 22px 0 0;
   padding: 0;
