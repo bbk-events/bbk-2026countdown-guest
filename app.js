@@ -9,8 +9,8 @@
   var FORM_ENDPOINT = String(CFG.endpoint || CFG.formEndpoint || '').trim();
   var FORM_MODE = String(CFG.formMode || 'no-cors').toLowerCase();
   var EVENT_START = new Date(CFG.eventStart || '2026-12-31T19:00:00+09:00');
-  var DEADLINE = new Date(CFG.deadline || '2026-12-31T13:00:00+09:00');
-  if (isNaN(DEADLINE.getTime())) DEADLINE = new Date('2026-12-31T13:00:00+09:00');
+  var DEADLINE = new Date(CFG.deadline || '2027-01-01T02:00:00+09:00');
+  if (isNaN(DEADLINE.getTime())) DEADLINE = new Date('2027-01-01T02:00:00+09:00');
 
   var EVENT_NAME = '2026 BILLBOARD KOREA NIGHT : COUNTDOWN';
 
